@@ -1,0 +1,512 @@
+/* =========================
+   RESET
+========================= */
+
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 1.2rem;
+    color: #cbd5e1;
+}
+.header-title{
+    font-family: 'Poppins', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.header-subtitle{
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #cbd5e1;
+}
+.marquee-container{
+    width: 100%;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.marquee-text{
+    display: inline-block;
+    white-space: nowrap;
+    color: #cbd5e1;
+    font-size: 1.2rem;
+    animation: marquee 12s linear infinite;
+}
+
+@keyframes marquee{
+    from{
+        transform: translateX(100%);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+/* =========================
+   NAVIGATION
+========================= */
+
+nav{
+    background: white;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+nav a{
+    color: #0f172a;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #2563eb;
+}
+
+nav a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #2563eb;
+    transition: 0.3s;
+}
+
+nav a:hover::after{
+    width: 100%;
+}
+
+/* =========================
+   COMMON SECTION STYLING
+========================= */
+
+section{
+    padding: 80px 10%;
+}
+
+section h2{
+    text-align: center;
+    margin-bottom: 35px;
+    color: #0f172a;
+    font-size: 2rem;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+#hero{
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        to right,
+        #dbeafe,
+        #f0f9ff
+    );
+    text-align: center;
+}
+
+#hero img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 25px;
+    border: 5px solid #2563eb;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+#hero h2{
+    font-size: 3rem;
+    color: #0f172a;
+}
+
+#hero h3{
+    color: #2563eb;
+    margin: 15px 0;
+}
+
+#hero p{
+    max-width: 650px;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+#hero button{
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#hero button:hover{
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+#about{
+    background: white;
+}
+
+#about p{
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+#skills{
+    background: #f8fafc;
+}
+
+.skills-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill-card{
+    background: white;
+    color: #2563eb;
+    font-weight: bold;
+    padding: 15px 25px;
+    border-radius: 25px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.skill-card:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   EDUCATION
+========================= */
+.education-card{
+    background: white;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+}
+#education{
+    background: white;
+    text-align: center;
+}
+
+#education h3{
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+#projects{
+    background: #f8fafc;
+}
+
+.project-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.project-card{
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.project-card h3{
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.project-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   CERTIFICATIONS
+========================= */
+
+#certifications{
+    background: white;
+}
+
+#certifications ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+#certifications li{
+    background: #eef2ff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+#certifications li:hover{
+    transform: translateY(-5px);
+}
+
+/* =========================
+   RESUME
+========================= */
+
+#resume{
+    text-align: center;
+    background: #eef2ff;
+}
+
+#resume a{
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#resume a:hover{
+    background: #1d4ed8;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+#contact{
+    background: white;
+    text-align: center;
+}
+
+#contact p{
+    margin: 12px 0;
+}
+
+#contact a{
+    color: #2563eb;
+    text-decoration: none;
+}
+
+#contact a:hover{
+    text-decoration: underline;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size: 2rem;
+    }
+
+    #hero h2{
+        font-size: 2rem;
+    }
+
+    #hero img{
+        width: 150px;
+        height: 150px;
+    }
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+
+    section{
+        padding: 60px 5%;
+    }
+}
+/* =====================
+   DARK MODE
+===================== */
+
+#theme-toggle{
+    margin-left: 20px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.dark-mode{
+    background: #0f172a;
+    color: white;
+}
+
+.dark-mode header{
+    background: #020617;
+}
+
+.dark-mode nav{
+    background: #1e293b;
+}
+
+.dark-mode nav a{
+    color: white;
+}
+
+.dark-mode section{
+    background: #1e293b !important;
+    color: white;
+}
+
+.dark-mode h2,
+.dark-mode h3{
+    color: #60a5fa !important;
+}
+
+.dark-mode .project-card,
+.dark-mode .skill-card,
+.dark-mode .education-card,
+.dark-mode #certifications li{
+    background: #334155;
+    color: white;
+}
+
+.dark-mode footer{
+    background: #020617;
+}
+
+/* =====================
+   FADE ANIMATION
+===================== */
+
+.fade{
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease;
+}
+
+.fade.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =====================
+   PROJECT BUTTONS
+===================== */
+
+.project-card button{
+    margin-top: 15px;
+    padding: 8px 15px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-card button:hover{
+    background: #1d4ed8;
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.social-icons a{
+    font-size: 2rem;
+    color: #2563eb;
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    transform: translateY(-5px);
+    color: #1d4ed8;
+}
